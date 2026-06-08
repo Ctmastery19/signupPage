@@ -1,0 +1,12 @@
+.input {
+    padding: 10px;
+    border: 2px solid #eee;
+    margin: 5px 0px;
+
+}
+
+.prac {
+    padding: 5px;
+    border: 1px solid red;
+    grid-template-rows: repeat(10px, minmax(0, 1fr));
+}
